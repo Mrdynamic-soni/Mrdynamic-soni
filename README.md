@@ -1,6 +1,6 @@
 
 # Hi, I am SAURABH SONI,
-SDE @ timelyai | Full Stack Developer| React-Native | Express.js | AWS | Trainer | SDE | JavaScript | DSA | React | Node | Python | Flask | Building scalable applications for enterprises 
+SSE @ Cooachlogik | Full Stack Developer| React-Native | Express.js | AWS | Trainer | SDE | JavaScript | DSA | React | Node | Python | Flask | Building scalable applications for enterprises 
  
 
 </em></p>
